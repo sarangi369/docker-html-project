@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive demo website for practicing DevOps CI/CD labs.">
+  <title>CloudNova | DevOps Practice App</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">C</span> CloudNova</a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#workflow">Workflow</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#workflow">Explore Lab <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> CLOUD-NATIVE DEMO APPLICATION</p>
+        <h1>Build. Ship.<br><span>Scale with confidence.</span></h1>
+        <p class="hero-description">A lightweight static website to help you practice real-world DevOps workflows—from Git commits to automated deployments.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#workflow">Explore the workflow <span>→</span></a>
+          <a class="button button-ghost" href="#features">View features</a>
+        </div>
+        <div class="hero-proof"><div class="avatars"><span>JD</span><span>MK</span><span>AS</span></div><p><strong>Ready for your lab</strong><br>HTML · CSS · JavaScript</p></div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative cloud deployment illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cloud-card">
+          <div class="cloud-top"><span class="window-dots">● ● ●</span><span>deployment.status</span><span class="status">● LIVE</span></div>
+          <div class="terminal">
+            <p><span class="muted">$</span> git push origin main</p>
+            <p class="success">✓ Changes pushed successfully</p>
+            <p><span class="muted">$</span> docker build -t cloudnova .</p>
+            <p class="success">✓ Image built successfully</p>
+            <p><span class="muted">$</span> docker run -p 8080:80 cloudnova</p>
+            <p class="success">✓ Application is running</p>
+            <div class="terminal-cursor">_</div>
+          </div>
+          <div class="deploy-footer"><span>DEPLOYMENT PIPELINE</span><strong>3 / 3 stages passed</strong></div>
+          <div class="progress"><span></span></div>
+        </div>
+        <div class="floating-chip chip-top">☁️ Cloud ready</div>
+        <div class="floating-chip chip-bottom">✓ Build successful</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>100%</strong><span>Static & lightweight</span></div>
+      <div><strong>3</strong><span>Core web technologies</span></div>
+      <div><strong>∞</strong><span>Ways to automate</span></div>
+      <div><strong>1</strong><span>DevOps learning journey</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><p class="eyebrow">WHY CLOUDNOVA</p><h2>A simple app. <span>Real DevOps practice.</span></h2><p>Use this project as the application source in your CI/CD pipeline.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon purple">⌘</div><h3>Version control</h3><p>Push code to GitHub and practice branching, pull requests, and webhooks.</p><a href="#workflow">Learn more ↗</a></article>
+        <article class="feature-card"><div class="feature-icon blue">▣</div><h3>Container ready</h3><p>Package the website into a small Nginx Docker image and run it anywhere.</p><a href="#workflow">Learn more ↗</a></article>
+        <article class="feature-card"><div class="feature-icon green">⇧</div><h3>CI/CD automation</h3><p>Build a Jenkins pipeline to validate, build, publish, and deploy each change.</p><a href="#workflow">Learn more ↗</a></article>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="workflow">
+      <div class="workflow-copy"><p class="eyebrow">YOUR PRACTICE ROADMAP</p><h2>From source code<br>to <span>live application.</span></h2><p>Try each step manually first, then automate the entire process using Jenkins.</p><a class="button button-primary" href="README.md">Open lab guide <span>→</span></a></div>
+      <div class="steps">
+        <div class="step"><span class="step-number">01</span><div><h3>Commit source code</h3><p>Git · GitHub repository</p></div><span class="step-check">✓</span></div>
+        <div class="step"><span class="step-number">02</span><div><h3>Build Docker image</h3><p>Dockerfile · Nginx</p></div><span class="step-check">✓</span></div>
+        <div class="step"><span class="step-number">03</span><div><h3>Automate with Jenkins</h3><p>Jenkinsfile · Pipeline</p></div><span class="step-check">✓</span></div>
+        <div class="step"><span class="step-number">04</span><div><h3>Deploy and verify</h3><p>EC2 · Port mapping · Browser</p></div><span class="step-check">✓</span></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact"><p class="eyebrow">READY TO PRACTICE?</p><h2>Your next deployment<br>starts with <span>one commit.</span></h2><p>Change this page, push your code, and watch your pipeline run.</p><a class="button button-primary" href="https://github.com/">Start with GitHub ↗</a></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">C</span> CloudNova</a><p>DevOps practice project · Built with HTML, CSS & JavaScript</p><span>© <span id="year"></span> CloudNova Labs</span></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
